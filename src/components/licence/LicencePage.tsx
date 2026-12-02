@@ -35,6 +35,7 @@ import type { LicencePageData } from "@/lib/licences/types";
  */
 export async function LicencePage({ data: d, page }: { data: LicencePageData; page: Page }) {
   const google = await getGoogleReviews();
+  const isAreaPage = /^P\d+-A\d+$/.test(d.id);
   const name = page.headline ?? page.title;
   let n = 0;
   const tone = () => (n++ % 2 === 1 ? "cream" : undefined); // first section white, then alternate
@@ -145,18 +146,20 @@ export async function LicencePage({ data: d, page }: { data: LicencePageData; pa
           <PillarSection id="related" tone="cream" eyebrow="Our services" title="Other services we offer in Chennai">
             <OtherMainServices currentPath={page.path} />
           </PillarSection>
-        ) : /^P\d+-A\d+$/.test(d.id) ? (
-          // Area page: the same service in every other area we serve
-          <PillarSection id="areas" tone="cream" eyebrow={d.service} title="Areas we serve">
-            <AreaLinks related={d.related} />
-          </PillarSection>
-        ) : (
+        ) : isAreaPage ? null : (
           <PillarSection id="related" tone="cream" eyebrow="Related services" title={d.relatedTitle ?? "Other business services in Chennai"}>
             <RelatedLinks related={d.related} />
           </PillarSection>
         )}
 
         <LeadCta title={d.final.title} sub={d.final.sub} message={d.final.message} service={d.service} page={page.path} google={google} />
+
+        {isAreaPage && (
+          // Area page: the same service in every other area we serve, as the last block before the footer
+          <PillarSection id="areas" tone="cream" eyebrow={d.service} title="Areas we serve">
+            <AreaLinks related={d.related} />
+          </PillarSection>
+        )}
       </main>
       <Footer />
       <MobileCtaBar callLabel="Talk to an expert" message={d.hero.whatsapp} />

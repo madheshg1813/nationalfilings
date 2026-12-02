@@ -1,3 +1,4 @@
+import { ServiceAreas } from "@/components/blocks/ServiceAreas";
 import { OtherMainServices } from "@/components/blocks/OtherMainServices";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
@@ -179,6 +180,7 @@ export default async function IncomeTaxConsultantPage() {
           google={google}
           callLabel={CALL_LABEL}
         />
+        <ServiceAreas pillarId="P3" />
       </main>
       <Footer />
       <MobileCtaBar callLabel={CALL_LABEL} message={hero.whatsapp} />

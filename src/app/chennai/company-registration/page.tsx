@@ -1,3 +1,4 @@
+import { ServiceAreas } from "@/components/blocks/ServiceAreas";
 import { OtherMainServices } from "@/components/blocks/OtherMainServices";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
@@ -171,6 +172,7 @@ export default async function CompanyRegistrationPage() {
           page={pillar.path}
           google={google}
         />
+        <ServiceAreas pillarId="P1" />
       </main>
       <Footer />
       <MobileCtaBar callLabel="Talk to an expert" message={hero.whatsapp} />

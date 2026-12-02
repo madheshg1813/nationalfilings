@@ -1,3 +1,4 @@
+import { ServiceAreas } from "@/components/blocks/ServiceAreas";
 import { OtherMainServices } from "@/components/blocks/OtherMainServices";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
@@ -170,6 +171,7 @@ export default async function GstConsultantPage() {
           callLabel="Talk to GST expert"
           whatsappLabel="WhatsApp now"
         />
+        <ServiceAreas pillarId="P2" />
       </main>
       <Footer />
       <MobileCtaBar callLabel="Talk to GST expert" message={hero.whatsapp} />
