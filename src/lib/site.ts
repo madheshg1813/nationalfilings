@@ -1,7 +1,7 @@
 /**
  * ONE source of truth for business details.
  * Phone and address copied from the Google Business Profile (keep them identical to it for local SEO).
- * TODO(client): fill whatsapp, email and the live domain.
+ * Contact email set by the client on 2026-12-03.
  * Empty values are hidden on the page and left out of the schema.
  */
 export const site = {
@@ -16,7 +16,7 @@ export const site = {
     "Company registration, GST, income tax, TDS, trademark, NGO and licence services for startups, SMEs, professionals and NGOs across India.",
   phone: "+91 89391 01000" as string, // display format
   whatsapp: "918939101000" as string, // digits only with country code (same number as the phone, confirmed 2026-10-05)
-  email: "" as string,
+  email: "contactus@nationalfilings.co.in" as string,
   address: {
     street: "Corporate Office No 27, 1st Floor, Pallavaram to Main Road, Karaima Nagar, Kundrathur" as string,
     city: "Chennai" as string,

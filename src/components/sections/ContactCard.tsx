@@ -33,8 +33,8 @@ export function ContactCard({ title, text, message, showForm = false }: Props) {
                 </a>
               )}
               {site.email && (
-                <a href={`mailto:${site.email}`} className="btn-on-ink">
-                  <Mail className="h-4 w-4" />
+                <a href={`mailto:${site.email}`} className="btn-on-ink max-w-full max-[374px]:!px-4 max-[374px]:!text-[13px]">
+                  <Mail className="h-4 w-4 shrink-0" />
                   {site.email}
                 </a>
               )}
