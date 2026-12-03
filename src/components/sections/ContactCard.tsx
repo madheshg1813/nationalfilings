@@ -21,7 +21,8 @@ export function ContactCard({ title, text, message, showForm = false }: Props) {
               </h2>
               <p className="mt-2 max-w-xl text-[14px] leading-relaxed text-white/70 sm:text-[16px]">{text}</p>
             </div>
-            <div className="flex flex-wrap gap-2.5 sm:gap-3">
+            {/* One column of buttons: full width on phones, all as wide as the widest from tablets up */}
+            <div className="flex flex-col gap-2.5 sm:w-max sm:gap-3 lg:shrink-0 [&>a]:min-h-12">
               <a href={whatsappLink(message)} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 <WhatsAppIcon className="h-4 w-4" />
                 Message us on WhatsApp

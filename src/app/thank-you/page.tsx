@@ -34,7 +34,7 @@ export default async function ThankYouPage({ searchParams }: { searchParams: Pro
             {service ? `An expert will call you about ${service} shortly. ` : "An expert will call you shortly. "}
             If it&apos;s urgent, message us on WhatsApp and we&apos;ll pick it up right away.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-2.5 sm:gap-3">
+          <div className="mx-auto mt-8 flex w-full max-w-[340px] flex-col gap-2.5 sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center sm:gap-3">
             <a
               href={whatsappLink(`Hi National Filings, I just sent an enquiry${service ? ` about ${service}` : ""}.`)}
               target="_blank"

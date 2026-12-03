@@ -61,7 +61,7 @@ export default function ContactPage() {
                   Tell us what you need and we&apos;ll call you back with the documents, the fee and the next step. No obligation.
                 </p>
 
-                <div className="mt-6 flex flex-wrap gap-2.5 sm:mt-8 sm:gap-3">
+                <div className="mt-6 flex flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-3">
                   <a href={whatsappLink("Hi National Filings, I'd like to talk to an expert.")} target="_blank" rel="noopener noreferrer" className="btn-whatsapp">
                     <WhatsAppIcon className="h-4 w-4" />
                     WhatsApp us

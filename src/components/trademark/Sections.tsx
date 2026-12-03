@@ -345,9 +345,9 @@ export function DocumentsGuide() {
             href={whatsappLink(documentsHelp.message)}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-whatsapp mt-4 w-full !py-3 sm:ml-[22px] sm:w-auto"
+            className="btn-whatsapp mt-4 w-full !py-3 max-[374px]:!px-3 max-[374px]:!text-[13px] sm:ml-[22px] sm:w-auto"
           >
-            <WhatsAppIcon className="h-[18px] w-[18px]" />
+            <WhatsAppIcon className="h-[18px] w-[18px] shrink-0" />
             Send documents on WhatsApp
           </a>
         </div>
@@ -704,7 +704,7 @@ export function ObjectionGuide() {
                 </li>
               ))}
             </ul>
-            <div className="mt-6 flex flex-wrap gap-2.5">
+            <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
               <a href={whatsappLink(objection.message)} target="_blank" rel="noopener noreferrer" className="btn-whatsapp !py-3">
                 <WhatsAppIcon className="h-[18px] w-[18px]" />
                 Send your objection

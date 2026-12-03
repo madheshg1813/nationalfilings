@@ -55,10 +55,10 @@ export function LeadCta({
             </h2>
             <p className="relative mx-auto mt-3 max-w-xl text-[14px] leading-relaxed text-white/70 sm:mt-4 sm:text-[17px] lg:mx-0">{sub}</p>
 
-            <div className="relative mt-7 flex flex-wrap items-center justify-center gap-2 min-[375px]:gap-2.5 sm:mt-8 sm:gap-3 lg:justify-start">
+            <div className="relative mx-auto mt-7 flex w-full max-w-[340px] flex-col gap-2.5 sm:mt-8 sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-3 lg:justify-start">
               {tel && (
-                <a href={tel} className="btn-primary max-[374px]:!px-3.5 max-[374px]:!text-[13px]">
-                  <Phone className="h-4 w-4 max-[374px]:hidden" aria-hidden />
+                <a href={tel} className="btn-primary">
+                  <Phone className="h-4 w-4 shrink-0" aria-hidden />
                   {callLabel}
                 </a>
               )}
@@ -66,9 +66,9 @@ export function LeadCta({
                 href={whatsappLink(message)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-whatsapp max-[374px]:!px-3.5 max-[374px]:!text-[13px]"
+                className="btn-whatsapp"
               >
-                <WhatsAppIcon className="h-4 w-4 max-[374px]:hidden" />
+                <WhatsAppIcon className="h-4 w-4 shrink-0" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">{whatsappLabel}</span>
               </a>
