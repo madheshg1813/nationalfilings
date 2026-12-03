@@ -65,12 +65,12 @@ export function PillarHero({ trail, eyebrow, headline: h, sub, badges, whatsapp,
             <p className="mx-auto max-w-[560px] text-[15.5px] leading-relaxed text-ink-muted sm:text-[19px] lg:mx-0 lg:text-[20px]">{sub}</p>
 
             {/* id is used by the mobile sticky bar to know when the hero buttons have scrolled away */}
-            <div id="hero-ctas" className="mt-7 flex items-center justify-center gap-2.5 sm:mt-9 sm:gap-3.5 lg:justify-start">
+            <div id="hero-ctas" className="mx-auto mt-7 flex w-full max-w-[340px] flex-col gap-2.5 sm:mx-0 sm:mt-9 sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:justify-center sm:gap-3.5 lg:justify-start">
               <a
                 href={tel ?? whatsappLink(whatsapp)}
-                className="btn-primary group !py-3.5 shadow-[0_14px_30px_-14px_rgba(0,131,130,0.9)] sm:!px-7 sm:!py-4 sm:!text-[16.5px] max-[374px]:!px-3.5 max-[374px]:!text-[13px]"
+                className="btn-primary group !py-3.5 shadow-[0_14px_30px_-14px_rgba(0,131,130,0.9)] sm:!px-7 sm:!py-4 sm:!text-[16.5px]"
               >
-                <Phone className="h-4 w-4 max-[374px]:hidden sm:h-[18px] sm:w-[18px]" aria-hidden />
+                <Phone className="h-4 w-4 shrink-0 sm:h-[18px] sm:w-[18px]" aria-hidden />
                 {callLabel}
                 <ArrowRight className="hidden h-4 w-4 transition-transform group-hover:translate-x-0.5 sm:block" aria-hidden />
               </a>
@@ -78,9 +78,9 @@ export function PillarHero({ trail, eyebrow, headline: h, sub, badges, whatsapp,
                 href={whatsappLink(whatsapp)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn !py-3.5 text-ink-soft ring-1 ring-inset ring-ink/10 hover:bg-ink/[0.03] hover:text-ink sm:!px-6 sm:!py-4 sm:!text-[16px] max-[374px]:!px-3.5 max-[374px]:!text-[13px]"
+                className="btn !py-3.5 text-ink-soft ring-1 ring-inset ring-ink/10 hover:bg-ink/[0.03] hover:text-ink sm:!px-6 sm:!py-4 sm:!text-[16px]"
               >
-                <WhatsAppIcon className="h-4 w-4 text-whatsapp max-[374px]:hidden sm:h-[18px] sm:w-[18px]" />
+                <WhatsAppIcon className="h-4 w-4 shrink-0 text-whatsapp sm:h-[18px] sm:w-[18px]" />
                 <span className="sm:hidden">WhatsApp</span>
                 <span className="hidden sm:inline">WhatsApp consultation</span>
               </a>

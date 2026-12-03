@@ -39,7 +39,7 @@
     @apply text-[14px] leading-relaxed text-ink-muted sm:text-[17px];
   }
   .btn {
-    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-3 text-[14px] font-semibold transition duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:px-6 sm:text-[15px];
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-transparent px-5 py-3 text-[14px] font-semibold transition duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:px-6 sm:text-[15px];
   }
   .btn-primary {
     @apply btn bg-brand-deep text-white shadow-[0_8px_20px_-10px_rgba(0,131,130,0.7)] hover:bg-brand-hover;

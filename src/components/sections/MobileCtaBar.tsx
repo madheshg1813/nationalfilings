@@ -38,25 +38,30 @@ export function MobileCtaBar({ callLabel = "Call us", message }: { callLabel?: s
         show ? "translate-y-0" : "pointer-events-none translate-y-full"
       }`}
     >
-      <div className="shell flex items-center gap-2.5 pt-2.5">
+      {/* Two equal columns: same width, same height, label centred on one line at every phone width (320px up) */}
+      <div className="shell grid grid-cols-2 gap-2.5 pt-2.5 max-[359px]:px-3">
         <a
           href={whatsappLink(message ?? finalCta.whatsapp.message)}
           target="_blank"
           rel="noopener noreferrer"
           tabIndex={show ? 0 : -1}
-          className="btn-whatsapp min-w-0 flex-1 !py-3"
+          className="btn-whatsapp h-12 min-w-0 !px-3 !py-0"
         >
-          <WhatsAppIcon /> WhatsApp
+          <WhatsAppIcon className="h-4 w-4 shrink-0" /> WhatsApp
         </a>
         <a
           href={tel ?? whatsappLink(finalCta.consult.message)}
           {...(tel ? {} : { target: "_blank", rel: "noopener noreferrer" })}
           tabIndex={show ? 0 : -1}
-          className="btn-ghost min-w-0 flex-1 !py-3"
+          aria-label={tel ? callLabel : undefined}
+          className="btn-ghost h-12 min-w-0 !px-3 !py-0"
         >
           {tel ? (
             <>
-              <Phone className="h-4 w-4 max-[359px]:hidden" /> {callLabel}
+              {/* Page labels such as "Talk to a trademark expert" are too long for half a phone screen, so the bar uses a short label */}
+              <Phone className="h-4 w-4 shrink-0" />
+              <span className="min-[360px]:hidden">Call us</span>
+              <span className="hidden min-[360px]:inline">Call an expert</span>
             </>
           ) : (
             <>
