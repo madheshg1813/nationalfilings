@@ -63,5 +63,6 @@ export const SERVICE = "Company Registration";
 export const GST_SERVICE = "GST Services";
 export const NGO_SERVICE = "NGO Registration";
 export const INCOME_TAX_SERVICE = "Income Tax Services";
+export const TRADEMARK_SERVICE = "Trademark Registration";
 
 export const relatedTitle = "Related registration services in Chennai";

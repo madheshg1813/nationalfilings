@@ -1,3 +1,4 @@
+import { ServiceAreas } from "@/components/blocks/ServiceAreas";
 import { OtherMainServices } from "@/components/blocks/OtherMainServices";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
@@ -196,6 +197,8 @@ export default async function TrademarkRegistrationPage() {
           google={google}
           callLabel={CALL_LABEL}
         />
+
+        <ServiceAreas pillarId="P5" />
       </main>
       <Footer />
       <MobileCtaBar callLabel={CALL_LABEL} message={hero.whatsapp} />
