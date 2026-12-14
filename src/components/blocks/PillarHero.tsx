@@ -49,12 +49,13 @@ export function PillarHero({ trail, eyebrow, headline: h, sub, badges, whatsapp,
               <span className="eyebrow-text mb-4 block sm:mb-5">{eyebrow}</span>{" "}
             </>
           )}
-          <span className="block font-display text-[2.625rem] font-extrabold max-[359px]:text-[2.25rem] leading-[1] tracking-[-0.04em] text-ink sm:text-[2.75rem] md:text-[3.5rem] lg:text-[4.5rem] xl:text-[4.75rem]">
-            {/* phones: one flowing sentence (fewer, fuller lines); 2 fixed lines from sm up */}
+          <span className="block font-display text-[clamp(1.75rem,9.4vw,2.625rem)] font-extrabold leading-[1] tracking-[-0.04em] text-ink sm:text-[2.75rem] md:text-[3.5rem] lg:text-[4.5rem] xl:text-[4.75rem]">
+            {/* phones: one flowing sentence (fewer, fuller lines); 2 fixed lines from sm up. Font scales with the screen width
+                so long area names such as Iyyappanthangal fit on one line at 320px */}
             <span className="sm:block">{h.line1}</span>{" "}
             <span className="sm:mt-2 sm:block">
               {h.line2Before}
-              <span className="accent-gradient">{h.accent}</span>
+              <span className="accent-gradient max-sm:whitespace-normal">{h.accent}</span>
               {h.line2After}
             </span>
           </span>

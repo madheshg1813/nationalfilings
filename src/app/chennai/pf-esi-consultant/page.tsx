@@ -10,6 +10,7 @@ import { InlineCta } from "@/components/blocks/InlineCta";
 import { HeroTrust } from "@/components/blocks/HeroTrust";
 import { TrustSection } from "@/components/blocks/TrustSection";
 import { LeadCta } from "@/components/blocks/LeadCta";
+import { ServiceAreas } from "@/components/blocks/ServiceAreas";
 import { PayrollComplianceIllustration } from "@/components/pf-esi/PayrollComplianceIllustration";
 import {
   SchemeComparison,
@@ -184,6 +185,8 @@ export default async function PfEsiConsultantPage() {
           google={google}
           callLabel={CALL_LABEL}
         />
+
+        <ServiceAreas pillarId="P6" />
       </main>
       <Footer />
       <MobileCtaBar callLabel={CALL_LABEL} message={hero.whatsapp} />

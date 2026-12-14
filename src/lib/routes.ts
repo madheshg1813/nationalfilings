@@ -183,6 +183,20 @@ export const pillars: Pillar[] = [
     icon: "Users",
     blurb: "PF and ESI registration for employers, and monthly contribution filings.",
     clusters: [c("P6-C1", "PF Registration", "pf-esi-registration-service")],
+    localities: [
+      c("P6-A1", "PF and ESI Consultant in Kundrathur", "pf-esi-consultant-in-kundrathur"),
+      c("P6-A2", "PF and ESI Consultant in Pallavaram", "pf-esi-consultant-in-pallavaram"),
+      c("P6-A3", "PF and ESI Consultant in Pammal", "pf-esi-consultant-in-pammal"),
+      c("P6-A4", "PF and ESI Consultant in Anakaputhur", "pf-esi-consultant-in-anakaputhur"),
+      c("P6-A5", "PF and ESI Consultant in Chromepet", "pf-esi-consultant-in-chromepet"),
+      c("P6-A6", "PF and ESI Consultant in Tambaram", "pf-esi-consultant-in-tambaram"),
+      c("P6-A7", "PF and ESI Consultant in Porur", "pf-esi-consultant-in-porur"),
+      c("P6-A8", "PF and ESI Consultant in Mangadu", "pf-esi-consultant-in-mangadu"),
+      c("P6-A9", "PF and ESI Consultant in Poonamallee", "pf-esi-consultant-in-poonamallee"),
+      c("P6-A10", "PF and ESI Consultant in Gerugambakkam", "pf-esi-consultant-in-gerugambakkam"),
+      c("P6-A11", "PF and ESI Consultant in Iyyappanthangal", "pf-esi-consultant-in-iyyappanthangal"),
+      c("P6-A12", "PF and ESI Consultant in Sriperumbudur", "pf-esi-consultant-in-sriperumbudur"),
+    ],
   },
 ];
 
