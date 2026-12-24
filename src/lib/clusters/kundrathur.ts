@@ -20,7 +20,7 @@ export const kundrathurPage: LicencePageData = {
   ...base,
   meta: {
     ...base.meta,
-    description: "Company registration in Kundrathur with a local office. Choose between a private limited company, LLP, OPC or firm, and we prepare and file everything.",
+    description: "Company registration in Kundrathur with a local office. Choose between a private limited company, LLP, OPC or firm, and we file everything for you.",
   },
   benefitsSection: {
     title: "When a Kundrathur business should register as a company",
