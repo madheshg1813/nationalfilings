@@ -23,6 +23,7 @@ import {
   MistakeCards,
   ReasonCards,
   RelatedLinks,
+  ServiceLinks,
 } from "./Sections";
 import { getGoogleReviews } from "@/lib/google-reviews";
 import type { Page } from "@/lib/page";
@@ -158,6 +159,7 @@ export async function LicencePage({ data: d, page }: { data: LicencePageData; pa
           // Area page: the same service in every other area we serve, as the last block before the footer
           <PillarSection id="areas" tone="cream" eyebrow={d.service} title="Areas we serve">
             <AreaLinks related={d.related} />
+            <ServiceLinks pillarId={d.id.split("-")[0]} />
           </PillarSection>
         )}
       </main>

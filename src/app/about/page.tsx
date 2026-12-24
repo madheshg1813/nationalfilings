@@ -2,7 +2,7 @@ import { ArrowRight, Star } from "lucide-react";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { PageHero } from "@/components/sections/PageHero";
-import { ContactCard } from "@/components/sections/ContactCard";
+import { LeadCta } from "@/components/blocks/LeadCta";
 import { WhyUs } from "@/components/sections/WhyUs";
 import { PlatformProfiles } from "@/components/sections/PlatformProfiles";
 import { PageSchema } from "@/components/PageSchema";
@@ -159,11 +159,12 @@ export default async function AboutPage() {
         />
         <PlatformProfiles google={googleLive} />
         <div className="pt-4 sm:pt-8" />
-        <ContactCard
+        <LeadCta
           title="Let's talk about your filing"
-          text="Tell us what you need and we'll confirm the documents, the fee and the next step."
+          sub="Tell us what you need and we'll confirm the documents, the fee and the next step."
           message="Hi National Filings, I'd like to talk to an expert."
-          showForm
+          page="/about"
+          google={googleLive}
         />
       </main>
       <Footer />

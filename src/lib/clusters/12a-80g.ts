@@ -207,9 +207,9 @@ export const twelveA80gPage: LicencePageData = {
     { icon: "Users", label: "Society registration", href: clusterHref("P4-C2") },
     { icon: "Building2", label: "Section 8 company registration", href: clusterHref("P4-C3") },
     { icon: "IndianRupee", label: "Income tax consultant", href: pillarHref("P3") },
-    { icon: "ClipboardCheck", label: "ROC compliance", href: clusterHref("P1-C5") },
     { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
     { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
+    { icon: "Mail", label: "GST notice reply", href: clusterHref("P2-C4") },
   ],
   relatedTitle: "Related NGO services in Chennai",
 

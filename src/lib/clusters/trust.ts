@@ -209,8 +209,8 @@ export const trustPage: LicencePageData = {
     { icon: "ReceiptIndianRupee", label: "12A and 80G registration", href: clusterHref("P4-C4") },
     { icon: "IndianRupee", label: "Income tax consultant", href: pillarHref("P3") },
     { icon: "ShieldCheck", label: "Trademark registration", href: pillarHref("P5") },
-    { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
     { icon: "Users", label: "PF and ESI consultant", href: pillarHref("P6") },
+    { icon: "Palette", label: "Copyright registration", href: clusterHref("P5-C1") },
   ],
   relatedTitle: "Related NGO services in Chennai",
 

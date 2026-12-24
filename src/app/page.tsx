@@ -11,11 +11,12 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { PlatformProfiles } from "@/components/sections/PlatformProfiles";
 import { RecentActivity } from "@/components/sections/RecentActivity";
 import { Faq } from "@/components/sections/Faq";
-import { FinalCta } from "@/components/sections/FinalCta";
+import { LeadCta } from "@/components/blocks/LeadCta";
 import { Footer } from "@/components/sections/Footer";
 import { MobileCtaBar } from "@/components/sections/MobileCtaBar";
 import { PageSchema } from "@/components/PageSchema";
 import { definePage } from "@/lib/page";
+import { finalCta } from "@/lib/home";
 import { servicesItemList } from "@/lib/schema";
 import { testimonials, visible } from "@/lib/proof";
 import { getGoogleReviews } from "@/lib/google-reviews";
@@ -49,7 +50,7 @@ export default async function HomePage() {
         <PlatformProfiles continued={hasReviews} google={google} />
         <RecentActivity />
         <Faq className="bg-cream-soft" />
-        <FinalCta />
+        <LeadCta title={finalCta.title} sub={finalCta.sub} message={finalCta.whatsapp.message} page="/" google={google} />
       </main>
       <Footer />
       <MobileCtaBar />

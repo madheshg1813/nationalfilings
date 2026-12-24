@@ -364,8 +364,8 @@ export const faqs = [
     a: "No. There is no minimum paid-up capital for a private limited company, LLP or OPC. Many founders start with ₹10,000 to ₹1 lakh. Authorised capital affects government fees, so we help you choose a sensible figure.",
   },
   {
-    q: "Can I use my home address as the registered office?",
-    a: "Yes. A residential address can be the registered office. You need a recent utility bill and, if the property isn't in your name, a no-objection letter from the owner. You can change the address later.",
+    q: "Does a new company need a commercial office address?",
+    a: "No. A residential address can be the registered office. You need a recent utility bill and, if the property isn't in your name, a no-objection letter from the owner. You can change the address later.",
   },
   {
     q: "What happens after business registration in Chennai?",

@@ -415,8 +415,8 @@ export const faqs = [
     a: "Below 20 employees, PF isn't usually mandatory, but you can register voluntarily if the employer and most employees agree. Many growing businesses do this to offer the benefit early.",
   },
   {
-    q: "What is a UAN?",
-    a: "The Universal Account Number is a PF number that stays with an employee for life, across employers. Each new job adds a member ID under the same UAN, which makes transfers and withdrawals easier.",
+    q: "What is a UAN and who creates it?",
+    a: "The Universal Account Number is a PF number that stays with an employee for life, across employers. EPFO issues it when an employer first enrols the person. Each new job adds a member ID under the same UAN, which makes transfers and withdrawals easier.",
   },
   {
     q: "How do employees transfer PF when they change jobs?",

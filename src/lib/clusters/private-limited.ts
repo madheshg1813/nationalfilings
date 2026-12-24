@@ -189,7 +189,7 @@ export const privateLimitedPage: LicencePageData = {
     { q: "What do I receive after incorporation?", a: "A Certificate of Incorporation with the company's CIN, along with its PAN and TAN. EPFO and ESIC registration numbers are issued through the same SPICe+ filing, and you can apply for GST and a bank account in it too." },
     { q: "What must a new company do after registration?", a: "Appoint the first auditor within 30 days, open a bank account, collect the share money and file INC-20A within 180 days, issue share certificates and hold board meetings. Missing INC-20A blocks the company from doing business and attracts penalties." },
     { q: "What are the yearly ROC filings for a private limited company?", a: "An AGM, audited financial statements in AOC-4, the annual return in MGT-7 or MGT-7A, DIR-3 KYC for each director and the income tax return. An audit is compulsory every year, whatever the turnover." },
-    { q: "Can an NRI or foreign national be a director?", a: "Yes, as long as at least one director meets the residency requirement in India. Foreign directors need apostilled or notarised documents, and foreign shareholding must follow FEMA rules." },
+    { q: "Can an NRI or foreigner join a private limited company as a director?", a: "Yes, as long as at least one director meets the residency requirement in India. Foreign directors need apostilled or notarised documents, and foreign shareholding must follow FEMA rules." },
   ],
 
   related: [
@@ -197,10 +197,10 @@ export const privateLimitedPage: LicencePageData = {
     { icon: "Handshake", label: "LLP registration", href: clusterHref("P1-C1") },
     { icon: "UserRound", label: "One person company registration", href: clusterHref("P1-C2") },
     { icon: "ClipboardCheck", label: "ROC compliance", href: clusterHref("P1-C5") },
-    { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
     { icon: "ShieldCheck", label: "Trademark registration", href: pillarHref("P5") },
     { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
-    { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
+    { icon: "Palette", label: "Copyright registration", href: clusterHref("P5-C1") },
+    { icon: "Users", label: "PF and ESI registration", href: clusterHref("P6-C1") },
   ],
   relatedTitle,
 

@@ -69,3 +69,9 @@ export const areaIndex = (id: string) => Number(id.split("-A")[1]) - 1;
 
 /** Kundrathur is where our office is; every other area is served over WhatsApp, email and office visits */
 export const isOfficeArea = (area: string) => area === "Kundrathur";
+
+/** Short forms for hand-written area content (the Kundrathur pages) */
+export const card = (icon: string, title: string, line: string) => ({ icon, title, line });
+export const labelled = (icon: string, label: string, title: string, line: string, highlight = false) => ({ icon, label, title, line, highlight });
+export const mistake = (icon: string, title: string, problem: string, fix: string) => ({ icon, title, problem, fix });
+export const faq = (q: string, a: string) => ({ q, a });

@@ -382,8 +382,8 @@ export const faqs = [
     a: "Yes, if it is distinctive and not similar to an existing mark for related goods or services. Brand name registration in Chennai starts with a search to check this. Registering a company name with the MCA does not give you trademark rights; they are separate.",
   },
   {
-    q: "What is a trademark class?",
-    a: "Goods and services are grouped into 45 classes: 1 to 34 for products and 35 to 45 for services. Your trademark is protected only in the classes you file in, so choosing the right classes matters. We map what you sell to the correct classes.",
+    q: "How many trademark classes does my business need?",
+    a: "It depends on what you sell. Goods and services are grouped into 45 classes: 1 to 34 for products and 35 to 45 for services. Your trademark is protected only in the classes you file in, so choosing the right classes matters. We map what you sell to the correct classes.",
   },
   {
     q: "What happens if someone copies my brand?",

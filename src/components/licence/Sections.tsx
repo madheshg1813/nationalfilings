@@ -82,7 +82,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { AutoScrollRow } from "@/components/ui/AutoScrollRow";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { whatsappLink } from "@/lib/site";
-import { linkTarget } from "@/lib/routes";
+import { isBuilt, linkTarget, pillars } from "@/lib/routes";
 import type { LicencePageData } from "@/lib/licences/types";
 
 const ICONS: Record<string, LucideIcon> = {
@@ -112,9 +112,12 @@ function CardLink({ href, className, children }: { href: string; className: stri
 
 /* 2 · Benefits: tinted icon cards, 4 across ---------------------------- */
 
+/** Three across for six cards, so the last row is full; otherwise four */
+const wideColumns = (count: number) => (count % 4 && count % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4");
+
 export function BenefitCards({ benefits }: { benefits: LicencePageData["benefits"] }) {
   return (
-    <ul className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
+    <ul className={`grid grid-cols-2 gap-2.5 sm:gap-4 ${wideColumns(benefits.length)}`}>
       {benefits.map((b, i) => (
         <Reveal as="li" key={b.title} delay={(i % 4) * 0.05} className="h-full">
           <div className="group h-full rounded-2xl border border-ink/[0.06] bg-white p-3.5 transition duration-300 hover:-translate-y-1 hover:border-brand/25 hover:shadow-[0_18px_40px_-24px_rgba(15,60,58,0.5)] sm:rounded-3xl sm:p-5">
@@ -134,7 +137,7 @@ export function BenefitCards({ benefits }: { benefits: LicencePageData["benefits
 
 export function ApplicantGrid({ applicants }: { applicants: LicencePageData["applicants"] }) {
   return (
-    <ul className="grid gap-2.5 min-[420px]:grid-cols-2 sm:gap-3 lg:grid-cols-4">
+    <ul className={`grid gap-2.5 min-[420px]:grid-cols-2 sm:gap-3 ${wideColumns(applicants.length)}`}>
       {applicants.map((a, i) => (
         <Reveal as="li" key={a.title} delay={(i % 4) * 0.04} className="h-full">
           <div className="flex h-full items-start gap-3 rounded-2xl border border-ink/[0.07] bg-white p-3.5 sm:p-4">
@@ -406,6 +409,24 @@ export function AreaLinks({ related }: { related: LicencePageData["related"] }) 
           </li>
         );
       })}
+    </ul>
+  );
+}
+
+/** The specific services under an area page's main service, as text links below the areas */
+export function ServiceLinks({ pillarId }: { pillarId: string }) {
+  const services = (pillars.find((p) => p.id === pillarId)?.clusters ?? []).filter((c) => isBuilt(c.path));
+  if (!services.length) return null;
+  return (
+    <ul className="mx-auto mt-6 flex max-w-5xl flex-wrap justify-center gap-x-5 gap-y-1 sm:mt-8">
+      {services.map((c) => (
+        <li key={c.id}>
+          <a href={c.path} className="inline-flex min-h-11 items-center gap-1 text-[14px] font-semibold text-brand-deep underline-offset-4 hover:underline">
+            {c.title}
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+          </a>
+        </li>
+      ))}
     </ul>
   );
 }

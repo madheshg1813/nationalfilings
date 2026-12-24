@@ -208,9 +208,9 @@ export const copyrightPage: LicencePageData = {
     { icon: "Building2", label: "Private limited registration", href: clusterHref("P1-C6") },
     { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
     { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
-    { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
     { icon: "Award", label: "ISO certification", href: licenceHref("L7") },
     { icon: "IndianRupee", label: "Income tax consultant", href: pillarHref("P3") },
+    { icon: "Store", label: "Proprietorship registration", href: clusterHref("P1-C4") },
   ],
   relatedTitle: "Related brand and business services in Chennai",
 

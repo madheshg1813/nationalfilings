@@ -209,7 +209,7 @@ export const opcPage: LicencePageData = {
     { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
     { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
     { icon: "Handshake", label: "LLP registration", href: clusterHref("P1-C1") },
-    { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
+    { icon: "Palette", label: "Copyright registration", href: clusterHref("P5-C1") },
   ],
   relatedTitle,
 

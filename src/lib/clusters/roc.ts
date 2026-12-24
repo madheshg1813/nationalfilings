@@ -209,9 +209,9 @@ export const rocPage: LicencePageData = {
     { icon: "Handshake", label: "LLP registration", href: clusterHref("P1-C1") },
     { icon: "UserRound", label: "One person company registration", href: clusterHref("P1-C2") },
     { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
-    { icon: "IndianRupee", label: "Income tax consultant", href: pillarHref("P3") },
     { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
-    { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
+    { icon: "Building2", label: "Section 8 company registration", href: clusterHref("P4-C3") },
+    { icon: "Users", label: "PF and ESI registration", href: clusterHref("P6-C1") },
   ],
   relatedTitle,
 

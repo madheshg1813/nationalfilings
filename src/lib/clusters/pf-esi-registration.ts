@@ -193,10 +193,10 @@ export const pfEsiRegistrationPage: LicencePageData = {
   faqs: [
     { q: "When is PF registration compulsory?", a: "When your establishment employs 20 or more people. Employers with fewer staff can register voluntarily. Under the Code on Social Security, 2020, coverage generally continues even if the headcount later falls." },
     { q: "When is ESI registration required in Chennai?", a: "ESI generally applies to establishments with 10 or more employees in notified areas, which include Chennai. It covers employees earning up to ₹21,000 a month." },
-    { q: "How much are PF and ESI contributions?", a: "PF is 12% of wages from the employee and 12% from the employer, with part of the employer's share going to the pension scheme. ESI is 3.25% from the employer and 0.75% from the employee." },
+    { q: "What will I pay each month after PF and ESI registration?", a: "PF is 12% of wages from the employee and 12% from the employer, with part of the employer's share going to the pension scheme. ESI is 3.25% from the employer and 0.75% from the employee." },
     { q: "How long does PF and ESI registration in Chennai take?", a: "Usually a few working days for each, once documents are ready. Both are done online through the EPFO and ESIC portals." },
     { q: "Is there a fee for PF or ESI registration?", a: "No. There is no government fee to register. Our fee covers the coverage check, both registrations and setting up your employees." },
-    { q: "What is a UAN?", a: "The Universal Account Number is each employee's permanent PF number. It stays the same across jobs, so their PF moves with them." },
+    { q: "Does every employee get a UAN when we register?", a: "The Universal Account Number is each employee's permanent PF number. It stays the same across jobs, so their PF moves with them." },
     { q: "What are the monthly compliance deadlines?", a: "Both PF and ESI contributions for a month are due by the 15th of the following month, filed on the EPFO and ESIC portals." },
     { q: "Has anything changed with the new labour codes?", a: "Yes. PF and ESI now come under the Code on Social Security, 2020, in force since 21 November 2025. The basic registration duties remain, but the definition of wages and some rules have changed, so it's worth checking your setup." },
   ],

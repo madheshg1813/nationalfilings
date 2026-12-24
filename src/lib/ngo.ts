@@ -409,7 +409,7 @@ export const faqs = [
     a: "Yes. Trusts, societies and Section 8 companies can receive CSR funds if they have 12A and 80G, register with the MCA using Form CSR-1, and usually have a three-year track record of charitable work. Many companies prefer Section 8 companies, but registered trusts and societies are eligible too.",
   },
   {
-    q: "How many people do I need to start an NGO?",
+    q: "What is the minimum number of founders for each type of NGO?",
     a: "A trust usually has at least two trustees. A society in Tamil Nadu needs at least seven members. A Section 8 company needs at least two directors and two members, who can be the same people.",
   },
   {

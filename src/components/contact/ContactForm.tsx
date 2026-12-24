@@ -32,6 +32,7 @@ function Submit() {
 
 /**
  * `compact`: name + mobile only, with the service fixed to `defaultService` (for short forms on service pages).
+ * Without a `defaultService` the short form also asks for the service (home and about pages).
  */
 export function ContactForm({
   defaultService: initialService,
@@ -62,6 +63,36 @@ export function ContactForm({
       </p>
     ) : null;
   const a11y = (f: LeadField) => ({ "aria-invalid": Boolean(err(f)), "aria-describedby": err(f) ? `${f}-error` : undefined });
+
+  const serviceField = (
+      <div>
+        <label htmlFor="service" className="mb-1.5 block text-[13.5px] font-semibold text-ink">
+          What do you need help with?
+        </label>
+        <div className="relative">
+          <select
+            id="service"
+            name="service"
+            required
+            defaultValue={v.service ?? defaultService ?? ""}
+            className={`${input} ${border("service")} appearance-none pr-10 ${v.service || defaultService ? "" : "text-ink-faint"}`}
+            onChange={(e) => e.currentTarget.classList.toggle("text-ink-faint", !e.currentTarget.value)}
+            {...a11y("service")}
+          >
+            <option value="" disabled>
+              Choose a service
+            </option>
+            {serviceOptions.map((s) => (
+              <option key={s} value={s} className="text-ink">
+                {s}
+              </option>
+            ))}
+          </select>
+          <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" aria-hidden />
+        </div>
+        {fieldError("service")}
+      </div>
+  );
 
   return (
     // key: remount with the submitted values after a failed attempt, so nothing typed is lost
@@ -104,7 +135,9 @@ export function ContactForm({
         </div>
       </div>
 
-      {compact ? (
+      {compact && !initialService ? (
+        serviceField
+      ) : compact ? (
         <input type="hidden" name="service" value={defaultService ?? ""} />
       ) : (
         <>
@@ -124,33 +157,7 @@ export function ContactForm({
         </div>
       </div>
 
-      <div>
-        <label htmlFor="service" className="mb-1.5 block text-[13.5px] font-semibold text-ink">
-          What do you need help with?
-        </label>
-        <div className="relative">
-          <select
-            id="service"
-            name="service"
-            required
-            defaultValue={v.service ?? defaultService ?? ""}
-            className={`${input} ${border("service")} appearance-none pr-10 ${v.service || defaultService ? "" : "text-ink-faint"}`}
-            onChange={(e) => e.currentTarget.classList.toggle("text-ink-faint", !e.currentTarget.value)}
-            {...a11y("service")}
-          >
-            <option value="" disabled>
-              Choose a service
-            </option>
-            {serviceOptions.map((s) => (
-              <option key={s} value={s} className="text-ink">
-                {s}
-              </option>
-            ))}
-          </select>
-          <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" aria-hidden />
-        </div>
-        {fieldError("service")}
-      </div>
+      {serviceField}
 
       <div>
         <label htmlFor="message" className="mb-1.5 block text-[13.5px] font-semibold text-ink">

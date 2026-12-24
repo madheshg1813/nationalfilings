@@ -208,9 +208,9 @@ export const partnershipPage: LicencePageData = {
     { icon: "Store", label: "Proprietorship registration", href: clusterHref("P1-C4") },
     { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
     { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
-    { icon: "ScrollText", label: "Trade license", href: licenceHref("L3") },
     { icon: "Building2", label: "Private limited registration", href: clusterHref("P1-C6") },
     { icon: "Store", label: "Shop & establishment registration", href: licenceHref("L4") },
+    { icon: "Users", label: "PF and ESI registration", href: clusterHref("P6-C1") },
   ],
   relatedTitle,
 

@@ -212,7 +212,7 @@ export const gstReturnFilingPage: LicencePageData = {
     { icon: "IndianRupee", label: "Income tax consultant", href: pillarHref("P3") },
     { icon: "Building2", label: "Company registration", href: pillarHref("P1") },
     { icon: "ClipboardCheck", label: "ROC compliance", href: clusterHref("P1-C5") },
-    { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
+    { icon: "Handshake", label: "Partnership firm registration", href: clusterHref("P1-C3") },
   ],
   relatedTitle: "Related GST services in Chennai",
 

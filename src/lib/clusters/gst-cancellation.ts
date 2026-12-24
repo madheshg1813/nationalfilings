@@ -208,9 +208,9 @@ export const gstCancellationPage: LicencePageData = {
     { icon: "FileText", label: "GST return filing", href: clusterHref("P2-C2") },
     { icon: "Mail", label: "GST notice reply", href: clusterHref("P2-C4") },
     { icon: "Building2", label: "Company registration", href: pillarHref("P1") },
-    { icon: "ClipboardCheck", label: "ROC compliance", href: clusterHref("P1-C5") },
     { icon: "Handshake", label: "LLP registration", href: clusterHref("P1-C1") },
     { icon: "IndianRupee", label: "Income tax consultant", href: pillarHref("P3") },
+    { icon: "Store", label: "Proprietorship registration", href: clusterHref("P1-C4") },
   ],
   relatedTitle: "Related GST services in Chennai",
 

@@ -190,7 +190,6 @@ export const proprietorshipPage: LicencePageData = {
   ],
 
   related: [
-    { icon: "Building2", label: "Company registration", href: pillarHref("P1") },
     { icon: "UserRound", label: "One person company registration", href: clusterHref("P1-C2") },
     { icon: "Users", label: "Partnership firm registration", href: clusterHref("P1-C3") },
     { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
@@ -198,6 +197,7 @@ export const proprietorshipPage: LicencePageData = {
     { icon: "ScrollText", label: "Trade license", href: licenceHref("L3") },
     { icon: "Store", label: "Shop & establishment registration", href: licenceHref("L4") },
     { icon: "UtensilsCrossed", label: "FSSAI registration", href: licenceHref("L2") },
+    { icon: "FileWarning", label: "GST cancellation", href: clusterHref("P2-C3") },
   ],
   relatedTitle,
 

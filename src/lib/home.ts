@@ -266,7 +266,7 @@ export const faqs: { q: string; a: string }[] = [
     a: "Usually PAN and Aadhaar of each director, a photo, address proof, and proof of the registered office address with the owner's no-objection letter. We send an exact checklist for your structure before we begin.",
   },
   {
-    q: "How long does registration take?",
+    q: "How long will my registration or filing take?",
     a: "It depends on the service and on government processing time, which we do not control. We share the expected timeline once we have checked your documents, and we keep you updated at each stage.",
   },
   {
@@ -296,5 +296,4 @@ export const finalCta = {
   sub: "Deadlines don't move. Tell us what you need to file and we'll confirm the documents, the fee and the next step.",
   whatsapp: { label: "Chat on WhatsApp", message: "Hi National Filings, I have a filing due soon and need help." },
   consult: { label: "Book a consultation", message: "Hi National Filings, I'd like to book a consultation." },
-  directory: { label: "Browse all services", href: "#services" },
 };

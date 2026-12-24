@@ -210,7 +210,7 @@ export const llpPage: LicencePageData = {
     { icon: "ReceiptIndianRupee", label: "GST consultant", href: pillarHref("P2") },
     { icon: "Factory", label: "MSME registration", href: licenceHref("L1") },
     { icon: "UserRound", label: "One person company registration", href: clusterHref("P1-C2") },
-    { icon: "Signature", label: "Digital signature certificate", href: licenceHref("L6") },
+    { icon: "Store", label: "Proprietorship registration", href: clusterHref("P1-C4") },
   ],
   relatedTitle,
 

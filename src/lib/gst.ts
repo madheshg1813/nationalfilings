@@ -340,7 +340,7 @@ export const faqs = [
     a: "Regular taxpayers file GSTR-1 for sales and GSTR-3B for the tax summary, monthly or quarterly under the QRMP scheme (turnover up to ₹5 crore). Composition taxpayers file CMP-08 every quarter and GSTR-4 once a year. GSTR-9, the annual return, is mandatory above ₹2 crore turnover.",
   },
   {
-    q: "What happens if I file GST returns late?",
+    q: "What does a late GST return cost me?",
     a: "A late fee applies for every day of delay (lower for nil returns), up to a cap, plus 18% annual interest on any tax paid late. Not filing GSTR-3B for a while can also block your e-way bills. Our GST filing services in Chennai keep you ahead of every due date.",
   },
   {
@@ -348,16 +348,16 @@ export const faqs = [
     a: "Yes. We file GSTR-1 and GSTR-3B for shops, service providers, ecommerce sellers and small manufacturers, monthly or quarterly. You share your sales and purchase details on WhatsApp or email, and we confirm each filing.",
   },
   {
-    q: "I received a GST notice. What should I do?",
-    a: "Don't ignore it. Note the reply deadline on the notice, which is often 15 to 30 days, and send it to us. We explain what the department is asking for, prepare the reply with supporting documents and file it before the deadline.",
+    q: "Can you reply to a GST notice for me?",
+    a: "Yes. Don't ignore the notice. Note the reply deadline on it, which is often 15 to 30 days, and send it to us. We explain what the department is asking for, prepare the reply with supporting documents and file it before the deadline.",
   },
   {
     q: "How do I amend my GST registration?",
     a: "Changes to core details, such as business name, address or partners, are filed as an amendment application and approved by the officer, usually within 15 working days. Non-core details, like email or phone, update without approval. We file the amendment with the right proof.",
   },
   {
-    q: "How do I cancel my GST registration?",
-    a: "You apply for cancellation on the GST portal after filing any pending returns. Once the cancellation is approved, a final return (GSTR-10) must be filed within three months. We handle the whole process so no late fees are left behind.",
+    q: "Can you close my GST number if I shut the business?",
+    a: "Yes. The cancellation is applied for on the GST portal after any pending returns are filed. Once the cancellation is approved, a final return (GSTR-10) must be filed within three months. We handle the whole process so no late fees are left behind.",
   },
   {
     q: "Can I get a GST refund?",

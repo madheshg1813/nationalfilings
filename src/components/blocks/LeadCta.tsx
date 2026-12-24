@@ -24,8 +24,8 @@ export function LeadCta({
   title: string;
   sub: string;
   message: string;
-  /** Contact form service option this page maps to */
-  service: string;
+  /** Contact form service option this page maps to. Leave out on general pages, and the form asks for it. */
+  service?: string;
   page: string;
   google: GoogleReviews | null;
   callLabel?: string;
@@ -107,7 +107,7 @@ export function LeadCta({
           <div className="flex flex-col justify-center bg-white px-5 py-8 sm:px-10 sm:py-14">
             <p className="font-display text-[19px] font-bold text-ink sm:text-[22px]">Request a call back</p>
             <p className="mb-6 mt-1.5 text-[14px] leading-relaxed text-ink-muted sm:text-[15px]">
-              Just your name and number. An expert calls you during working hours, with no obligation.
+              {service ? "Just your name and number." : "Your name, number and what you need."} An expert calls you during working hours, with no obligation.
             </p>
             <ContactForm compact defaultService={service} page={page} />
           </div>

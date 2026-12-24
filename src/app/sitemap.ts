@@ -2,11 +2,12 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { licences, pillars } from "@/lib/routes";
 import { builtPages } from "@/lib/pages.generated";
+import { lastUpdated } from "@/lib/last-updated";
 
 /**
  * Every page that exists in src/app at build time (scripts/gen-pages.mjs), minus noindex pages.
  * Adding or removing a page folder updates the sitemap on the next build; nothing to edit here.
- * Priority and change frequency come from the page's role.
+ * The last-updated date comes from lib/last-updated.ts. Priority and change frequency come from the page's role.
  */
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -25,6 +26,6 @@ function role(path: string): Pick<Entry, "priority" | "changeFrequency"> {
 export default function sitemap(): MetadataRoute.Sitemap {
   return builtPages
     .filter((p) => !p.noindex)
-    .map((p) => ({ url: `${site.url}${p.path === "/" ? "" : p.path}`, ...role(p.path) }))
+    .map((p) => ({ url: `${site.url}${p.path === "/" ? "" : p.path}`, ...(lastUpdated(p.path) && { lastModified: lastUpdated(p.path) }), ...role(p.path) }))
     .sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0));
 }

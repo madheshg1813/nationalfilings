@@ -135,4 +135,5 @@
 @media (prefers-reduced-motion: reduce) {
   .marquee { overflow-x: auto; }
   .marquee-track { animation: none; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
 }
