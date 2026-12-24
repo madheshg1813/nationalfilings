@@ -251,7 +251,7 @@ export const comparison: { label: string; icon: string; values: [string, string]
     label: "Eligibility",
     icon: "Users",
     values: [
-      "Establishments with 20 or more employees; employees earning up to ₹15,000 a month (basic + DA) must be covered",
+      "Establishments with 20 or more employees; employees with wages up to ₹25,000 a month must be covered",
       "Establishments with 10 or more employees; employees earning up to ₹21,000 a month in gross wages",
     ],
   },
@@ -266,17 +266,17 @@ export const comparison: { label: string; icon: string; values: [string, string]
   {
     label: "Employer contribution",
     icon: "Building2",
-    values: ["12% of basic + DA (8.33% of it goes to the pension scheme, on capped wages), plus admin charges", "3.25% of gross wages"],
+    values: ["12% of wages (8.33% of it goes to the pension scheme, on capped wages), plus admin charges", "3.25% of gross wages"],
   },
   {
     label: "Employee contribution",
     icon: "UserRound",
-    values: ["12% of basic + DA", "0.75% of gross wages (not deducted for very low daily wages)"],
+    values: ["12% of wages", "0.75% of gross wages (not deducted for very low daily wages)"],
   },
   {
     label: "Coverage limits",
     icon: "Gauge",
-    values: ["Mandatory up to ₹15,000 a month; higher earners can be covered voluntarily", "Employees above ₹21,000 a month gross are outside ESI"],
+    values: ["Mandatory up to ₹25,000 a month (₹15,000 before 17 September 2026); higher earners can be covered voluntarily", "Employees above ₹21,000 a month gross are outside ESI"],
   },
   {
     label: "Government authority",
@@ -380,7 +380,7 @@ export const monthlyCta = {
 export const faqs = [
   {
     q: "Who needs PF registration?",
-    a: "Establishments with 20 or more employees usually must register for PF, and employees earning up to ₹15,000 a month in basic pay plus DA must be covered. Smaller employers can register voluntarily, and higher earners can be covered if the employer agrees.",
+    a: "Establishments with 20 or more employees usually must register for PF, and employees with wages up to ₹25,000 a month must be covered. That limit was ₹15,000 until 16 September 2026. Smaller employers can register voluntarily, and higher earners can be covered if the employer agrees.",
   },
   {
     q: "Who needs ESI registration?",
@@ -388,7 +388,7 @@ export const faqs = [
   },
   {
     q: "What is the PF contribution rate?",
-    a: "Usually 12% of basic pay plus DA from the employee and 12% from the employer. Of the employer's share, 8.33% goes to the pension scheme on wages up to ₹15,000, and the rest to the employee's PF account. Some establishments use a 10% rate. Small admin and insurance charges are added on top.",
+    a: "Usually 12% of wages from the employee and 12% from the employer. Of the employer's share, 8.33% goes to the pension scheme on wages up to ₹25,000, and the rest to the employee's PF account. Small admin and insurance charges are added on top.",
   },
   {
     q: "What is the ESI contribution rate?",

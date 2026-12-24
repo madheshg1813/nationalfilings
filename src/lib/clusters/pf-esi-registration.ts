@@ -10,7 +10,7 @@ import { clusterHref, licenceHref, pillarHref } from "./shared";
  * establishments with 20 or more employees (voluntary below that); ESI generally to establishments with 10 or more employees
  * in notified areas such as Chennai, covering employees earning up to ₹21,000 a month; ESI contributions 3.25% employer and
  * 0.75% employee; PF 12% each of wages, with the employer's share split between the provident fund and pension scheme;
- * monthly contributions due by the 15th. Sources conflict on the current PF wage ceiling, so it isn't quoted.
+ * monthly contributions due by the 15th. PF wage ceiling: ₹25,000 a month from 17 September 2026 (S.O. 5109(E), EPFO FAQs).
  */
 
 export const pfEsiRegistrationPage: LicencePageData = {

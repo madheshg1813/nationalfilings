@@ -13,7 +13,7 @@ import { type AreaInput, areaIndex, fitDescription, fitTitle, isOfficeArea, pick
  *   Both due by the 15th of the following month (ECR on the EPFO portal, contributions on the ESIC portal).
  * - Code on Social Security, 2020 in force since 21 November 2025; the definition of wages changed.
  * - No government fee to register. Companies incorporated through SPICe+ may already hold PF and ESI codes.
- * - Sources conflict on the current PF wage ceiling, so it isn't quoted.
+ * - PF wage ceiling: ₹25,000 a month from 17 September 2026 (S.O. 5109(E), EPFO FAQs).
  * Honesty rules: no prices, timelines are estimates, no promise about how fast EPFO or ESIC process anything.
  */
 export function pfEsiAreaPage({ id, area, kicker, sub }: AreaInput): LicencePageData {
