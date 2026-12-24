@@ -1,3 +1,5 @@
+import { oldSiteRedirects } from "./src/lib/old-site-redirects.mjs";
+
 // Launch switch: keep every URL out of search results until SITE_INDEXABLE=true is set on the live domain.
 // Crawling stays allowed so search engines can read the noindex.
 const indexable = process.env.SITE_INDEXABLE === "true";
@@ -27,6 +29,7 @@ const nextConfig = {
       { source: "/terms", destination: "/terms-and-conditions", permanent: true },
       // The Chennai hub page was live on 7 Oct 2026 and then removed; send its URL to the home page
       { source: "/chennai", destination: "/", permanent: true },
+      ...oldSiteRedirects,
     ];
   },
   async headers() {
