@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Inter, Sora } from "next/font/google";
 import { site } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
+import { ContactClicksTracked } from "@/components/contact/ContactClicksTracked";
 import { siteGraph } from "@/lib/schema";
 import "./globals.css";
 
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Script id="ga4" strategy="afterInteractive">
               {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
             </Script>
+            <ContactClicksTracked />
           </>
         ) : null}
         {/* Meta Pixel base code, on every page (Meta's snippet, loaded by Next's Script so it never blocks the page) */}
