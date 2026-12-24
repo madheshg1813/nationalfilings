@@ -5,6 +5,7 @@ import { Footer } from "@/components/sections/Footer";
 import { MobileCtaBar } from "@/components/sections/MobileCtaBar";
 import { Faq } from "@/components/sections/Faq";
 import { PageSchema } from "@/components/PageSchema";
+import { DeadlineNotice } from "@/components/blocks/DeadlineNotice";
 import { PillarHero } from "@/components/blocks/PillarHero";
 import { PillarSection } from "@/components/blocks/PillarSection";
 import { InlineCta } from "@/components/blocks/InlineCta";
@@ -24,6 +25,7 @@ import {
   Timeline,
   TimelineNote,
 } from "@/components/income-tax/Sections";
+import { belatedReturnNotice } from "@/lib/deadlines";
 import { servicePage } from "@/lib/page";
 import { getGoogleReviews } from "@/lib/google-reviews";
 import { audienceCta, CALL_LABEL, faqs, finalCta, hero, includedCta, messages, packagesCta, pillar, processCta, SERVICE, services, reasons } from "@/lib/income-tax";
@@ -36,6 +38,8 @@ const page = servicePage(pillar.path, {
   headline: "Income Tax Consultant in Chennai",
 });
 export const metadata = page.metadata;
+// Hourly, so the deadline notice goes away soon after its date
+export const revalidate = 3600;
 
 // Adds the tax services to the page's Service node (same @id, merged by search engines)
 const catalogue = {
@@ -55,6 +59,7 @@ export default async function IncomeTaxConsultantPage() {
       <PageSchema page={page} extra={[catalogue]} />
       <Header />
       <main>
+        <DeadlineNotice {...belatedReturnNotice} />
         <PillarHero
           trail={page.trail!}
           headline={hero.headline}

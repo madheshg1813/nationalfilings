@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { MobileCtaBar } from "@/components/sections/MobileCtaBar";
@@ -33,7 +34,7 @@ import type { LicencePageData } from "@/lib/licences/types";
  * backgrounds alternate white / cream automatically, so optional sections never break the rhythm.
  * The page goes live on its date in publish-schedule.json (the publish gate keeps it out of the build until then).
  */
-export async function LicencePage({ data: d, page }: { data: LicencePageData; page: Page }) {
+export async function LicencePage({ data: d, page, notice }: { data: LicencePageData; page: Page; /** Optional strip above the hero, e.g. <DeadlineNotice /> */ notice?: ReactNode }) {
   const google = await getGoogleReviews();
   const isAreaPage = /^P\d+-A\d+$/.test(d.id);
   const name = page.headline ?? page.title;
@@ -55,6 +56,7 @@ export async function LicencePage({ data: d, page }: { data: LicencePageData; pa
       <PageSchema page={page} extra={[catalogue]} />
       <Header />
       <main>
+        {notice}
         <PillarHero
           trail={page.trail!}
           headline={d.hero.headline}

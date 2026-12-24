@@ -5,6 +5,7 @@ import { Footer } from "@/components/sections/Footer";
 import { MobileCtaBar } from "@/components/sections/MobileCtaBar";
 import { Faq } from "@/components/sections/Faq";
 import { PageSchema } from "@/components/PageSchema";
+import { DeadlineNotice } from "@/components/blocks/DeadlineNotice";
 import { PillarHero } from "@/components/blocks/PillarHero";
 import { PillarSection } from "@/components/blocks/PillarSection";
 import { InlineCta } from "@/components/blocks/InlineCta";
@@ -24,6 +25,7 @@ import {
   Reasons,
   Services,
 } from "@/components/gst/Sections";
+import { gstAnnualReturnNotice } from "@/lib/deadlines";
 import { servicePage } from "@/lib/page";
 import { site } from "@/lib/site";
 import { getGoogleReviews } from "@/lib/google-reviews";
@@ -36,6 +38,8 @@ const page = servicePage(pillar.path, {
   headline: "GST Consultant in Chennai",
 });
 export const metadata = page.metadata;
+// Hourly, so the deadline notice goes away soon after its date
+export const revalidate = 3600;
 
 // Service catalogue on the page's Service node, and ProfessionalService on the site-wide LocalBusiness
 // (same @ids, so search engines merge them with the root graph).
@@ -67,6 +71,7 @@ export default async function GstConsultantPage() {
       <PageSchema page={page} extra={extra} />
       <Header />
       <main>
+        <DeadlineNotice {...gstAnnualReturnNotice} />
         <PillarHero
           trail={page.trail!}
           headline={hero.headline}
