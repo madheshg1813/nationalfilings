@@ -94,7 +94,7 @@ const ICONS: Record<string, LucideIcon> = {
   Handshake, FileSignature, CalendarCheck, Banknote, Percent, Stamp, ArrowLeftRight, Wallet, Calculator, UserPlus, TriangleAlert, PenLine, Coins, HeartHandshake,
 };
 
-function Icon({ name, className }: { name: string; className?: string }) {
+export function Icon({ name, className }: { name: string; className?: string }) {
   const I = ICONS[name] ?? ShieldCheck;
   return <I className={className} strokeWidth={1.75} aria-hidden />;
 }
@@ -224,6 +224,14 @@ export function DocumentCards({ documents, documentsNote }: Pick<LicencePageData
         ))}
       </AutoScrollRow>
 
+      <DocumentsNote documentsNote={documentsNote} />
+    </>
+  );
+}
+
+/** "Send your documents" bar under a documents section */
+export function DocumentsNote({ documentsNote }: Pick<LicencePageData, "documentsNote">) {
+  return (
       <Reveal className="mt-4 sm:mt-6">
         <div className="flex flex-col gap-4 rounded-2xl border border-brand/15 bg-brand-tint/60 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
           <div className="flex items-start gap-3">
@@ -242,7 +250,6 @@ export function DocumentCards({ documents, documentsNote }: Pick<LicencePageData
           </a>
         </div>
       </Reveal>
-    </>
   );
 }
 
@@ -321,7 +328,7 @@ export function MistakeCards({ mistakes }: { mistakes: LicencePageData["mistakes
 
 export function CostCards({ costs }: { costs: LicencePageData["costs"] }) {
   return (
-    <ul className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+    <ul className={`grid grid-cols-1 gap-3 sm:gap-4 ${costs.length === 3 ? "md:grid-cols-3" : "min-[420px]:grid-cols-2 lg:grid-cols-4"}`}>
       {costs.map((c, i) => {
         const free = Boolean(c.highlight);
         return (

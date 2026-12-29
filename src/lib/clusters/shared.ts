@@ -1,4 +1,4 @@
-import { licences, pillars, serviceHref } from "../routes";
+import { areaServices, licences, pillars, serviceHref } from "../routes";
 
 /**
  * Shared links for the cluster pages (Company Registration P1-C*, GST P2-C*, NGO P4-C*).
@@ -15,9 +15,9 @@ export const clusterRoute = (id: string) => {
 
 export const clusterHref = (id: string) => serviceHref(clusterRoute(id));
 
-/** Any pillar's locality page (P1-A1 Kundrathur...) */
+/** Any service's locality page (P1-A1 Kundrathur, L2-A1...) */
 export const localityRoute = (id: string) => {
-  const c = pillars.flatMap((p) => p.localities ?? []).find((x) => x.id === id);
+  const c = areaServices.flatMap((p) => p.localities ?? []).find((x) => x.id === id);
   if (!c) throw new Error(`localityRoute: unknown locality ${id}`);
   return c;
 };
@@ -47,7 +47,7 @@ export const nearbyAreas = (id: string, count = 11) => {
   const [pillarId, area] = id.split("-");
   const point = (localityId: string) => AREA_POINTS[localityId.split("-")[1]];
   const [lat, lng] = AREA_POINTS[area];
-  return (pillars.find((p) => p.id === pillarId)?.localities ?? [])
+  return (areaServices.find((p) => p.id === pillarId)?.localities ?? [])
     .filter((a) => a.id !== id && point(a.id))
     .map((a) => ({ a, d: Math.hypot(point(a.id)[0] - lat, point(a.id)[1] - lng) }))
     .sort((x, y) => x.d - y.d)
@@ -65,5 +65,6 @@ export const NGO_SERVICE = "NGO Registration";
 export const INCOME_TAX_SERVICE = "Income Tax Services";
 export const TRADEMARK_SERVICE = "Trademark Registration";
 export const PF_ESI_SERVICE = "PF & ESI Services";
+export const FSSAI_SERVICE = "FSSAI Registration";
 
 export const relatedTitle = "Related registration services in Chennai";

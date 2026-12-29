@@ -2,6 +2,7 @@ import { Plus } from "lucide-react";
 import { faqs as homeFaqs } from "@/lib/home";
 import { whatsappLink } from "@/lib/site";
 import { Reveal } from "@/components/ui/Reveal";
+import { FaqMore } from "./FaqMore";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 
@@ -26,6 +27,7 @@ export function Faq({
   message = "Hi National Filings, I have a question.",
   className = "",
   schema = true,
+  collapseOnPhone = false,
 }: {
   items?: { q: string; a: string }[];
   title?: string;
@@ -33,6 +35,8 @@ export function Faq({
   className?: string;
   /** FAQPage JSON-LD is emitted wherever the FAQ is used (on by default) */
   schema?: boolean;
+  /** Phones show the first half; an arrow button opens the rest (desktop always shows both columns) */
+  collapseOnPhone?: boolean;
 }) {
   const faqs = items;
   const half = Math.ceil(faqs.length / 2);
@@ -58,13 +62,16 @@ export function Faq({
         </Reveal>
 
         <div className="mt-7 grid gap-2.5 sm:mt-12 sm:gap-4 lg:grid-cols-2">
-          {cols.map((col, ci) => (
-            <div key={ci} className="flex flex-col gap-2.5 sm:gap-4">
-              {col.map((f, fi) => (
-                <Item key={f.q} {...f} open={ci === 0 && fi === 0} />
-              ))}
-            </div>
-          ))}
+          {cols.map((col, ci) => {
+            const Col = ci === 1 && collapseOnPhone ? FaqMore : "div";
+            return (
+              <Col key={ci} className="flex flex-col gap-2.5 sm:gap-4">
+                {col.map((f, fi) => (
+                  <Item key={f.q} {...f} open={ci === 0 && fi === 0} />
+                ))}
+              </Col>
+            );
+          })}
         </div>
 
         <div className="mt-6 flex flex-col items-center gap-3 text-center sm:mt-10 sm:flex-row sm:justify-center">

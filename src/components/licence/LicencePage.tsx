@@ -10,6 +10,7 @@ import { HeroTrust } from "@/components/blocks/HeroTrust";
 import { TrustSection } from "@/components/blocks/TrustSection";
 import { LeadCta } from "@/components/blocks/LeadCta";
 import { OtherMainServices, isMainService } from "@/components/blocks/OtherMainServices";
+import { ServiceAreas } from "@/components/blocks/ServiceAreas";
 import { LicenceIllustration } from "./LicenceIllustration";
 import {
   ApplicantGrid,
@@ -160,6 +161,8 @@ export async function LicencePage({ data: d, page }: { data: LicencePageData; pa
             <AreaLinks related={d.related} />
           </PillarSection>
         )}
+        {/* Main page of a licence with area pages (FSSAI): links to the published ones */}
+        {!isAreaPage && <ServiceAreas pillarId={d.id} />}
       </main>
       <Footer />
       <MobileCtaBar callLabel="Talk to an expert" message={d.hero.whatsapp} />

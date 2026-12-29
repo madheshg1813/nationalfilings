@@ -200,18 +200,36 @@ export const pillars: Pillar[] = [
   },
 ];
 
-export type Licence = ServicePage & { label: string; icon: IconName; blurb: string };
+export type Licence = ServicePage & { label: string; icon: IconName; blurb: string; /** Area pages, as on the pillars */ localities?: ServicePage[] };
 
 // Licence, registration and certification pages. Paths follow the user's briefs (no "-service" suffix).
 export const licences: Licence[] = [
   { id: "L1", label: "MSME Registration", title: "MSME / Udyam Registration in Chennai", path: "/chennai/msme-registration", icon: "Factory", blurb: "Udyam certificate for loans, subsidies and schemes." },
-  { id: "L2", label: "FSSAI Registration", title: "FSSAI Registration in Chennai", path: "/chennai/fssai-registration", icon: "UtensilsCrossed", blurb: "Food licence for restaurants, kitchens and sellers." },
+  { id: "L2", label: "FSSAI Registration", title: "FSSAI Registration in Chennai", path: "/chennai/fssai-registration", icon: "UtensilsCrossed", blurb: "Food licence for restaurants, kitchens and sellers.",
+    localities: [
+      c("L2-A1", "FSSAI Registration in Kundrathur", "fssai-registration-in-kundrathur"),
+      c("L2-A2", "FSSAI Registration in Pallavaram", "fssai-registration-in-pallavaram"),
+      c("L2-A3", "FSSAI Registration in Pammal", "fssai-registration-in-pammal"),
+      c("L2-A4", "FSSAI Registration in Anakaputhur", "fssai-registration-in-anakaputhur"),
+      c("L2-A5", "FSSAI Registration in Chromepet", "fssai-registration-in-chromepet"),
+      c("L2-A6", "FSSAI Registration in Tambaram", "fssai-registration-in-tambaram"),
+      c("L2-A7", "FSSAI Registration in Porur", "fssai-registration-in-porur"),
+      c("L2-A8", "FSSAI Registration in Mangadu", "fssai-registration-in-mangadu"),
+      c("L2-A9", "FSSAI Registration in Poonamallee", "fssai-registration-in-poonamallee"),
+      c("L2-A10", "FSSAI Registration in Gerugambakkam", "fssai-registration-in-gerugambakkam"),
+      c("L2-A11", "FSSAI Registration in Iyyappanthangal", "fssai-registration-in-iyyappanthangal"),
+      c("L2-A12", "FSSAI Registration in Sriperumbudur", "fssai-registration-in-sriperumbudur"),
+    ],
+  },
   { id: "L3", label: "Trade License", title: "Trade License in Chennai", path: "/chennai/trade-license", icon: "ScrollText", blurb: "Local authority permission to run your trade." },
   { id: "L4", label: "Shop & Establishment", title: "Shop and Establishment Registration in Chennai", path: "/chennai/shop-establishment-registration", icon: "Store", blurb: "State registration for shops, offices and outlets." },
   { id: "L5", label: "IEC Registration", title: "IEC Registration in Chennai", path: "/chennai/iec-registration", icon: "Globe", blurb: "Import Export Code for international trade." },
   { id: "L6", label: "Digital Signature Certificate", title: "Digital Signature Certificate in Chennai", path: "/chennai/digital-signature-certificate", icon: "KeyRound", blurb: "DSC for MCA, GST and government filings." },
   { id: "L7", label: "ISO Certification", title: "ISO Certification in Chennai", path: "/chennai/iso-certification", icon: "BadgeCheck", blurb: "ISO certification to raise business standards." },
 ];
+
+/** Every service that can have area pages */
+export const areaServices: (ServicePage & { label: string; localities?: ServicePage[] })[] = [...pillars, ...licences];
 
 /**
  * Where a service card links on the live site: the page once it's in the build (published), otherwise "" (no link).

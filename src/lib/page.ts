@@ -127,6 +127,10 @@ function findService(path: string): Found | null {
     const c = [...p.clusters, ...(p.localities ?? [])].find((x) => x.path === path);
     if (c) return { page: c, parents: isBuilt(p.path) ? [{ name: p.label, path: p.path }] : [] };
   }
+  for (const l of licences) {
+    const area = l.localities?.find((x) => x.path === path);
+    if (area) return { page: area, parents: isBuilt(l.path) ? [{ name: l.label, path: l.path }] : [] };
+  }
   const l = licences.find((x) => x.path === path);
   return l ? { page: l, parents: [] } : null;
 }

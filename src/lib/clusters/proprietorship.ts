@@ -136,7 +136,7 @@ export const proprietorshipPage: LicencePageData = {
   mistakes: [
     { icon: "Wallet", title: "Mixing personal and business money", problem: "One bank account for everything makes tax and GST records hard to defend.", fix: "We help you open a current account as soon as you have two business registrations." },
     { icon: "ReceiptIndianRupee", title: "Late GST registration", problem: "Selling across states or on marketplaces without GST, or crossing the threshold unnoticed.", fix: "We check your sales model and register at the right time." },
-    { icon: "CalendarClock", title: "Missed renewals", problem: "Trade licences and FSSAI registrations lapse while the business runs on.", fix: "We note the renewal dates for every licence you hold." },
+    { icon: "CalendarClock", title: "Missed renewals", problem: "A trade licence lapses while the business runs on.", fix: "We note the renewal dates for every licence you hold." },
     { icon: "FileWarning", title: "Wrong activity details", problem: "Udyam or GST codes that don't match the real business cause problems later.", fix: "We choose activity codes based on what you actually do." },
   ],
 
