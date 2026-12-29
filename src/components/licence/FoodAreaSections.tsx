@@ -14,20 +14,27 @@ const swipe = "-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-aut
 
 /* Why us: chat preview beside the reasons -------------------------------- */
 
-export function WhyPanel({ items, area }: { items: FoodAreaData["why"]["items"]; area: string }) {
+export function WhyPanel({ items, area, chat }: { items: FoodAreaData["why"]["items"]; area: string; chat?: FoodAreaData["why"]["chat"] }) {
+  const [ask, reply, file, answer, confirm] = chat ?? [
+    `I run a small kitchen in ${area}. What do I need?`,
+    "What do you serve, and what are your sales in a year?",
+    "Menu and address proof",
+    "Thanks. Here is your form to check before we file.",
+    "Looks right",
+  ];
   const bubble = "max-w-[85%] rounded-2xl px-3.5 py-2.5 text-[13.5px] leading-snug";
   return (
     <div className="grid gap-4 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
       {/* decorative: shows how documents are shared, not a real conversation */}
       <div className="hidden flex-col justify-center gap-3 rounded-3xl bg-ink p-8 lg:flex" aria-hidden>
-        <p className={`${bubble} self-end bg-lime text-ink`}>I run a small kitchen in {area}. What do I need?</p>
-        <p className={`${bubble} self-start bg-white/10 text-white`}>What do you serve, and what are your sales in a year?</p>
+        <p className={`${bubble} self-end bg-lime text-ink`}>{ask}</p>
+        <p className={`${bubble} self-start bg-white/10 text-white`}>{reply}</p>
         <div className={`${bubble} flex items-center gap-2 self-end bg-lime text-ink`}>
-          <Icon name="FileText" className="h-4 w-4" /> Menu and address proof
+          <Icon name="FileText" className="h-4 w-4" /> {file}
         </div>
-        <p className={`${bubble} self-start bg-white/10 text-white`}>Thanks. Here is your form to check before we file.</p>
+        <p className={`${bubble} self-start bg-white/10 text-white`}>{answer}</p>
         <p className={`${bubble} flex items-center gap-2 self-end bg-lime font-semibold text-ink`}>
-          <Check className="h-4 w-4" strokeWidth={3} /> Looks right
+          <Check className="h-4 w-4" strokeWidth={3} /> {confirm}
         </p>
       </div>
       <ul className="grid divide-y divide-ink/[0.08] rounded-3xl border border-ink/[0.07] bg-white px-4 sm:px-7">

@@ -22,7 +22,8 @@ export type FoodAreaData = Pick<LicencePageData, "id" | "service" | "meta" | "he
     mistakes: "cards" | "rows";
     costs: "cards" | "list";
   };
-  why: { title: string; lead: string; items: Item[]; cta: Cta };
+  /** `chat`: the five bubbles of the "panel" layout (customer, us, file sent, us, customer); a general one is used without it */
+  why: { title: string; lead: string; items: Item[]; cta: Cta; chat?: [string, string, string, string, string] };
   process: { title: string; lead: string };
   /** Photos are free Unsplash photos, each used once on the site; `line` shows in the "cards" layout */
   who: { title: string; lead: string; photos: { icon: string; title: string; line: string; image: string; alt: string; credit: string }[]; also: string };

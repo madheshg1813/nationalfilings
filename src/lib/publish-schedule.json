@@ -106,6 +106,14 @@
     { "date": "2026-12-29", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Kundrathur", "path": "/chennai/fssai-registration-in-kundrathur" },
     { "date": "2026-12-29", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Pallavaram", "path": "/chennai/fssai-registration-in-pallavaram" },
     { "date": "2026-12-30", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Pammal", "path": "/chennai/fssai-registration-in-pammal" },
-    { "date": "2026-12-30", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Anakaputhur", "path": "/chennai/fssai-registration-in-anakaputhur" }
+    { "date": "2026-12-30", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Anakaputhur", "path": "/chennai/fssai-registration-in-anakaputhur" },
+    { "date": "2026-12-31", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Chromepet", "path": "/chennai/fssai-registration-in-chromepet" },
+    { "date": "2026-12-31", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Tambaram", "path": "/chennai/fssai-registration-in-tambaram" },
+    { "date": "2027-01-01", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Porur", "path": "/chennai/fssai-registration-in-porur" },
+    { "date": "2027-01-01", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Mangadu", "path": "/chennai/fssai-registration-in-mangadu" },
+    { "date": "2027-01-02", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Poonamallee", "path": "/chennai/fssai-registration-in-poonamallee" },
+    { "date": "2027-01-02", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Gerugambakkam", "path": "/chennai/fssai-registration-in-gerugambakkam" },
+    { "date": "2027-01-03", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Iyyappanthangal", "path": "/chennai/fssai-registration-in-iyyappanthangal" },
+    { "date": "2027-01-03", "time": "09:00", "work": "Published locality page", "page": "FSSAI Registration in Sriperumbudur", "path": "/chennai/fssai-registration-in-sriperumbudur" }
   ]
 }

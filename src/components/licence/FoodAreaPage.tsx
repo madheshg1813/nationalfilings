@@ -61,7 +61,7 @@ export async function FoodAreaPage({ data: d, page }: { data: FoodAreaData; page
         <TrustSection />
 
         <PillarSection id="why-us" eyebrow="Why National Filings" title={d.why.title} lead={d.why.lead} cta={<InlineCta {...d.why.cta} whatsappLabel="WhatsApp us" />}>
-          {l.why === "icons" ? <ReasonCards reasons={d.why.items} /> : <WhyPanel items={d.why.items} area={area} />}
+          {l.why === "icons" ? <ReasonCards reasons={d.why.items} /> : <WhyPanel items={d.why.items} area={area} chat={d.why.chat} />}
         </PillarSection>
 
         <PillarSection id="process" tone="cream" eyebrow="How it works" title={d.process.title} lead={d.process.lead}>
